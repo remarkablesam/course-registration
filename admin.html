@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17372e">
+  <meta name="description" content="Registrar course registration approval queue for EBSU.">
+  <title>Course approvals | EBSU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body data-page="admin">
+  <header class="topbar"><a class="brand" href="../index.html"><span class="brand-mark"><i data-lucide="landmark"></i></span><span><strong>EBSU</strong><small>REGISTRAR WORKSPACE</small></span></a><a class="top-link" href="../index.html"><i data-lucide="arrow-left"></i> Results management</a></header>
+  <main class="workspace admin-workspace">
+    <section class="auth-card admin-login" id="adminLogin"><span class="section-index">REGISTRAR / SECURE ACCESS</span><h1>Course approvals</h1><p class="muted">Sign in to review student course registrations.</p><form id="adminLoginForm"><label class="field"><span>Registrar email</span><input id="adminEmail" type="email" value="registrar@ebsu.edu.ng" autocomplete="username" required></label><label class="field"><span>Password</span><input id="adminPassword" type="password" placeholder="Enter registrar password" autocomplete="current-password" required></label><div class="form-message" id="adminMessage" aria-live="polite"></div><button class="button button-primary button-wide" type="submit">Sign in <i data-lucide="arrow-right"></i></button></form><div class="demo-credentials"><span class="demo-label">DEMO REGISTRAR</span><span>registrar@ebsu.edu.ng</span><span>Registrar@123</span></div></section>
+    <section id="adminDashboard" class="hidden"><div class="workspace-heading"><div><span class="eyebrow">EBONYI STATE UNIVERSITY <i></i> REGISTRAR</span><h1>Course approvals</h1><p class="muted">Review, approve, or return student course registrations.</p></div><button class="button button-quiet button-small" id="adminSignOut" type="button">Sign out <i data-lucide="log-out"></i></button></div><div class="admin-metrics"><article class="metric"><span>Pending review</span><strong id="pendingMetric">0</strong></article><article class="metric"><span>Approved</span><strong id="approvedMetric">0</strong></article><article class="metric"><span>Returned to student</span><strong id="rejectedMetric">0</strong></article><article class="metric"><span>Total requests</span><strong id="totalMetric">0</strong></article></div><section class="surface queue-surface"><div class="queue-heading"><div><span class="section-index">ENROLMENT WORKFLOW</span><h2>Registration requests</h2></div><label class="filter-label">STATUS <select id="statusFilter"><option value="all">All requests</option><option value="pending">Pending</option><option value="approved">Approved</option><option value="rejected">Returned</option></select></label></div><div id="requestList" class="request-list"></div></section></section>
+  </main>
+  <dialog class="reject-dialog" id="rejectDialog"><form id="rejectForm"><span class="section-index">RETURN REGISTRATION</span><h2>Request changes</h2><p class="muted" id="rejectStudent"></p><label class="field"><span>Feedback for student</span><textarea id="rejectReason" rows="4" required placeholder="Explain what the student should correct..."></textarea></label><div class="dialog-actions"><button class="button button-quiet" type="button" id="cancelReject">Cancel</button><button class="button button-danger" type="submit">Return for changes</button></div></form></dialog>
+</body>
+</html>

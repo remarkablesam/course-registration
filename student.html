@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17372e">
+  <meta name="description" content="Select and submit course registrations for EBSU.">
+  <title>My course registration | EBSU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body data-page="student">
+  <header class="topbar"><a class="brand" href="../index.html"><span class="brand-mark"><i data-lucide="landmark"></i></span><span><strong>EBSU</strong><small>EBONYI STATE UNIVERSITY</small></span></a><div class="header-actions"><a class="top-link" href="../student-results.html">My results <i data-lucide="arrow-up-right"></i></a><button class="button button-quiet button-small" id="studentSignOut" type="button">Sign out <i data-lucide="log-out"></i></button></div></header>
+  <main class="workspace">
+    <div class="workspace-heading"><div><span class="eyebrow">STUDENT PORTAL <i></i> COURSE ENROLMENT</span><h1>Course registration</h1><p class="muted" id="studentWelcome">Choose the courses you plan to take this academic year.</p></div><div class="year-picker"><label for="academicYear">Academic year</label><select id="academicYear"><option value="2025/2026">2025 / 2026</option><option value="2026/2027">2026 / 2027</option><option value="2024/2025">2024 / 2025</option></select></div></div>
+    <div class="student-layout"><section class="surface course-section"><div class="surface-heading"><div><span class="section-index">AVAILABLE COURSES</span><h2>Select your courses</h2><p class="muted" id="studentDepartment"></p></div><span class="course-count" id="courseCount">0 courses</span></div><div id="registrationNotice" class="notice hidden" aria-live="polite"></div><div id="courseList" class="course-list"></div></section>
+      <aside class="surface summary-panel"><span class="section-index">YOUR REGISTRATION</span><h2>Selected courses</h2><div class="summary-stat"><span>Selected courses</span><strong id="selectedCount">0</strong></div><div class="summary-stat"><span>Total credit units</span><strong id="creditTotal">0 <small>/ 24</small></strong></div><div id="selectedList" class="selected-list"><p class="muted empty-copy">Select courses to build your registration.</p></div><div class="summary-state" id="registrationState"><span class="state-dot"></span><span id="registrationStateText">Not submitted</span></div><button class="button button-primary button-wide" id="submitRegistration" type="button"><i data-lucide="send"></i> Submit for approval</button><p class="summary-hint">Your selection is not final until it has been approved by the registrar.</p></aside></div>
+  </main><footer class="footer"><span><i></i> EBSU academic services</span><span>Course registration <b>/</b> 2026/2027</span></footer>
+</body>
+</html>

@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#17372e">
+  <meta name="description" content="EBSU student course registration.">
+  <title>Course registration | EBSU</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body data-page="student-login">
+  <header class="topbar"><a class="brand" href="../index.html"><span class="brand-mark"><i data-lucide="landmark"></i></span><span><strong>EBSU</strong><small>EBONYI STATE UNIVERSITY</small></span></a><a class="top-link" href="./admin.html">Registrar sign in <i data-lucide="arrow-up-right"></i></a></header>
+  <main class="login-layout"><section class="login-aside"><span class="eyebrow">ACADEMIC SERVICES <i></i> 2026/2027</span><h1>Make this semester<br><span>count.</span></h1><p>Register your courses online. Your department will review and approve your selection before it becomes official.</p><div class="steps"><div><span>01</span><p><strong>Select your courses</strong><small>Choose from your department's course catalogue.</small></p></div><div><span>02</span><p><strong>Submit for approval</strong><small>Track your request while your adviser reviews it.</small></p></div><div><span>03</span><p><strong>Confirm your enrolment</strong><small>Approved courses become your official registration.</small></p></div></div><div class="campus-label"><i data-lucide="map-pin"></i> Abakaliki · Ebonyi State, Nigeria</div></section>
+    <section class="auth-area"><form class="auth-card" id="studentLoginForm"><span class="section-index">STUDENT PORTAL / 01</span><h2>Sign in to register</h2><p class="muted">Use your EBSU student credentials to continue.</p><label class="field"><span>Student ID</span><input id="studentId" name="studentId" placeholder="EBSU/2022/0418" autocomplete="username" required></label><label class="field"><span>Password</span><input id="studentPassword" name="password" type="password" placeholder="Enter your password" autocomplete="current-password" required></label><div class="form-message" id="studentMessage" aria-live="polite"></div><button class="button button-primary button-wide" type="submit">Continue to registration <i data-lucide="arrow-right"></i></button><div class="demo-credentials"><span class="demo-label">DEMO STUDENT</span><span>EBSU/2022/0418</span><span>Student@123</span></div></form></section>
+  </main><footer class="footer"><span><i></i> EBSU academic services</span><span>Course registration <b>/</b> 2026/2027</span></footer>
+</body>
+</html>
